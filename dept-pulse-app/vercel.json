@@ -1,0 +1,8 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "functions": {
+    "api/future-story.ts": {
+      "maxDuration": 30
+    }
+  }
+}
